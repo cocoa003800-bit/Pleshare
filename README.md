@@ -1,2 +1,2 @@
-# Pleshere-with-OrianOS
-You no longer need to use ViboShare
+# Pleshere
+Quick Share now available on consumer devices!
