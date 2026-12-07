@@ -1,0 +1,21 @@
+# build output
+build/
+*.apk
+*.dex
+*.class
+
+# signing keys
+*.keystore
+*.jks
+
+# local / IDE
+local.properties
+.idea/
+.vscode/
+*.iml
+.DS_Store
+Thumbs.db
+
+# logs and generated media
+*.log
+*.wav
